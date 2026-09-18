@@ -1,2 +1,2 @@
-# Open-Sample-Proyect-
+# Open Sample Proyect
 Together, we will build a loyalty free sample library.
